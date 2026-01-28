@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 font-sans antialiased;
+}
+
+h1, h2, h3, h4 {
+  @apply font-serif;
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F1D27B 50%, #B8860B 100%);
+}
+
+.nav-link {
+  @apply text-slate-300 hover:text-gold-500 transition-colors duration-300 uppercase tracking-widest text-xs font-medium;
+}
+
+.luxury-btn {
+  @apply px-8 py-4 bg-gold-500 text-white font-semibold uppercase tracking-widest text-sm hover:bg-gold-600 transition-all duration-300 flex items-center gap-2;
+}
+
+.luxury-btn-outline {
+  @apply px-8 py-4 border border-gold-500 text-gold-500 font-semibold uppercase tracking-widest text-sm hover:bg-gold-500 hover:text-white transition-all duration-300 flex items-center gap-2;
+}
